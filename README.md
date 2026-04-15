@@ -1,37 +1,37 @@
-# canyinhaha
+# Catering Management System (Spring Boot + Vue)
 
-#### 介绍
-canyin
+This project is a fresh implementation for a catering management system built with a Spring Boot backend and a Vue 3 + Vite frontend. It supports customer and admin roles with JWT authentication.
 
-#### 软件架构
-软件架构说明
+## Structure
 
+- backend/  Spring Boot API (MyBatis Plus, JWT, MySQL)
+- frontend/ Vue 3 client (customer + admin pages)
+- docs/     API notes
 
-#### 安装教程
+## Backend setup
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+1. Create database and tables
 
-#### 使用说明
+   - Use `backend/src/main/resources/db/schema.sql`
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+2. Update database credentials
 
-#### 参与贡献
+   - `backend/src/main/resources/application.yml`
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
+3. Run the API
 
+   - `mvn -f backend/pom.xml spring-boot:run`
 
-#### 特技
+Swagger UI is available at `http://localhost:8080/swagger-ui.html`.
 
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+## Frontend setup
+
+1. Install dependencies
+
+   - `npm install`
+
+2. Start dev server
+
+   - `npm run dev`
+
+Set API base URL with `VITE_API_BASE` if needed.

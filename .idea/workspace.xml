@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6b48278e-1d98-4da6-9fd6-0267ce06c6e2" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.claude/settings.local.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/CateringApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/CateringApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/common/ApiResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/common/ApiResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/common/BusinessException.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/common/BusinessException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/common/ErrorCode.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/common/ErrorCode.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/JacksonConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/JacksonConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/MyBatisPlusConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/MyBatisPlusConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/SchemaMigrationRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/SchemaMigrationRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/TimestampMetaHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/TimestampMetaHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/WebMvcConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/config/WebMvcConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/CartController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/CartController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/CategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/CategoryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/ComboController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/ComboController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/ContentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/ContentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/DishController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/DishController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/FavoriteController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/FavoriteController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/OrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/OrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/ReviewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/ReviewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/StoreController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/StoreController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/admin/AdminCategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/admin/AdminCategoryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/admin/AdminContentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/admin/AdminContentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/admin/AdminUserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/controller/admin/AdminUserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/AddressRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/AddressRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/AppendReviewRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/AppendReviewRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/CartItemRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/CartItemRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/CategoryRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/CategoryRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ChangePasswordRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ChangePasswordRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ChangePhoneRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ChangePhoneRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ComboItemRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ComboItemRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ComboRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ComboRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ContentRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ContentRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/CreateOrderRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/CreateOrderRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/DishRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/DishRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/FavoriteRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/FavoriteRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ForgotPasswordCheckRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ForgotPasswordCheckRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ForgotPasswordRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ForgotPasswordRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/LoginRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/LoginRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/LoginResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/LoginResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/OrderItemRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/OrderItemRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/PageResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/PageResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ProfileUpdateRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ProfileUpdateRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/QuantityRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/QuantityRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/RegisterRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/RegisterRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ReviewRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ReviewRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ReviewResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/ReviewResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/SalesStatsResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/SalesStatsResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StatsResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StatsResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StatusUpdateRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StatusUpdateRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StoreAdminCreateRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StoreAdminCreateRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StoreRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/StoreRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/UserProfileResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/UserProfileResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/UserSummaryResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/dto/UserSummaryResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/BaseEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/BaseEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/CartItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/CartItem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Category.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Category.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Combo.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Combo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/ComboItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/ComboItem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Content.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Content.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Dish.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Dish.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Favorite.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Favorite.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Order.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/OrderItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/OrderItem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Review.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Review.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Store.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/Store.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/UserAddress.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/entity/UserAddress.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/CartItemMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/CartItemMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/CategoryMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/CategoryMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ComboItemMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ComboItemMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ComboMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ComboMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ContentMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ContentMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/DishMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/DishMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/FavoriteMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/FavoriteMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/OrderItemMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/OrderItemMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/OrderMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/OrderMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ReviewMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/ReviewMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/StoreMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/StoreMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/UserAddressMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/UserAddressMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/UserMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/mapper/UserMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/CustomUserDetailsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/CustomUserDetailsService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/JwtAuthenticationFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/JwtAuthenticationFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/JwtTokenProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/JwtTokenProvider.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/UserPrincipal.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/security/UserPrincipal.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/CartItemService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/CartItemService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/CategoryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/CategoryService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ComboItemService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ComboItemService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ComboService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ComboService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ContentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ContentService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/DishService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/DishService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/FavoriteService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/FavoriteService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/FileStorageService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/FileStorageService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/OrderItemService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/OrderItemService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/OrderService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/OrderService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ReviewService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/ReviewService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/StoreService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/StoreService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/UserAddressService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/UserAddressService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/UserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/UserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/CartItemServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/CartItemServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/CategoryServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/CategoryServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ComboItemServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ComboItemServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ComboServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ComboServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ContentServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ContentServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/DishServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/DishServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/FavoriteServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/FavoriteServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/OrderItemServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/OrderItemServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/OrderServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/OrderServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ReviewServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/ReviewServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/StoreServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/StoreServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/UserAddressServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/service/impl/UserAddressServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/util/OrderNoUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/util/OrderNoUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/util/PasswordValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/util/PasswordValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/catering/util/SecurityUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/catering/util/SecurityUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/combo_upgrade.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/db/combo_upgrade.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/review_upgrade.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/db/review_upgrade.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/schema.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/db/schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/store_isolation_upgrade.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/db/store_isolation_upgrade.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/db/user_store_upgrade.sql" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/db/user_store_upgrade.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/catering.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/api.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/api.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/App.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Cart.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Cart.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/ChangePassword.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/ChangePassword.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/ChangePhone.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/ChangePhone.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/ComboDetail.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/ComboDetail.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/DishDetail.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/DishDetail.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Home.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Home.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Login.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Login.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Menu.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Menu.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Orders.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Orders.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Profile.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Profile.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/Register.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/Register.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/admin/AdminCombos.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/admin/AdminCombos.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/admin/AdminContent.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/admin/AdminContent.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/admin/AdminMenu.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/admin/AdminMenu.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/admin/AdminOrders.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/admin/AdminOrders.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/admin/AdminSales.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/admin/AdminSales.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/pages/admin/AdminUsers.vue" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/pages/admin/AdminUsers.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/router/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/router/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/services/api.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/services/api.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/styles/theme.css" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/styles/theme.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/vite.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/vite.config.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3B4d0IDUKyIUwA4qOZ0FcEnkEvy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/BaiduNetdiskDownload/canyin&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Perforce&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;,
+    &quot;应用程序.CateringApplication.executor&quot;: &quot;Run&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="CateringApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="catering-system" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.catering.CateringApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.23774.435" />
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-IU-251.23774.435" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="6b48278e-1d98-4da6-9fd6-0267ce06c6e2" name="更改" comment="" />
+      <created>1773752052235</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773752052235</updated>
+      <workItem from="1773752053640" duration="1384000" />
+      <workItem from="1775658593794" duration="2428000" />
+      <workItem from="1776264168391" duration="162000" />
+      <workItem from="1776264343918" duration="1288000" />
+      <workItem from="1776279331104" duration="464000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

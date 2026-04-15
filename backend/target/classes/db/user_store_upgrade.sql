@@ -1,0 +1,4 @@
+USE food;
+
+ALTER TABLE users
+  ADD COLUMN store_id BIGINT NOT NULL DEFAULT 1001 AFTER role;
